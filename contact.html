@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & FAQ | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><span class="logo-leaf">🌿</span> Sundarban Trails</a>
+      <button class="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="destination.html" class="nav-link">Destinations</a></li>
+          <li><a href="package.html" class="nav-link">Packages & Pricing</a></li>
+          <li><a href="booking.html" class="nav-link nav-cta">Book Now</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="breadcrumb-separator">/</li>
+        <li aria-current="page">Contact & FAQ</li>
+      </ol>
+    </nav>
+
+    <div class="section-header" style="margin-top: 1rem;">
+      <span class="section-tag">Get In Touch</span>
+      <h1 class="section-title">Contact Our Dhaka Office</h1>
+      <p class="section-subtitle">Have questions about upcoming expedition departures, group bookings, or custom trips? Reach out to us.</p>
+    </div>
+
+    <!-- Office Details & Form Grid -->
+    <div class="grid grid-2" style="margin-bottom: 4.5rem; align-items: start;">
+      
+      <!-- Office Info -->
+      <div class="glass-panel" style="padding: 2.2rem;">
+        <h2 style="font-size: 1.5rem; color: var(--primary-deep); margin-bottom: 1.2rem;">Headquarters Information</h2>
+        
+        <div style="margin-bottom: 1.2rem;">
+          <strong style="color: var(--primary); display: block;">📍 Physical Address:</strong>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Suite 5B, Green Nature Plaza, House 42, Road 11, Dhanmondi, Dhaka-1209, Bangladesh.</p>
+        </div>
+
+        <div style="margin-bottom: 1.2rem;">
+          <strong style="color: var(--primary); display: block;">📞 Phone & WhatsApp:</strong>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">+880 1711 000000 / +880 1912 345678</p>
+        </div>
+
+        <div style="margin-bottom: 1.2rem;">
+          <strong style="color: var(--primary); display: block;">✉️ Email Inquiries:</strong>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">support@sundarbantrails.com.bd</p>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <strong style="color: var(--primary); display: block;">⏰ Operating Hours:</strong>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Saturday – Thursday: 9:00 AM – 8:00 PM<br>Friday: 3:00 PM – 8:00 PM</p>
+        </div>
+
+        <div style="background: rgba(17,76,62,0.06); padding: 1.2rem; border-radius: var(--radius-sm); border-left: 4px solid var(--teal);">
+          <p style="font-size: 0.88rem; color: var(--text-muted);">
+            🌱 <strong>Emergency Helpline:</strong> Active tour travelers can reach our 24/7 dedicated safety support desk at any time during an expedition.
+          </p>
+        </div>
+      </div>
+
+      <!-- Validated Form -->
+      <form id="contact-form" class="glass-panel" style="padding: 2.2rem;" novalidate>
+        <h2 style="font-size: 1.5rem; color: var(--primary-deep); margin-bottom: 1.2rem;">Send Us a Direct Message</h2>
+
+        <div class="form-group">
+          <label for="contact-name">Your Full Name *</label>
+          <input type="text" id="contact-name" class="form-control" placeholder="Enter your full name" required>
+          <span class="error-message" id="c-name-err">Please enter your name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Your Email Address *</label>
+          <input type="email" id="contact-email" class="form-control" placeholder="name@example.com" required>
+          <span class="error-message" id="c-email-err">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-subject">Subject *</label>
+          <input type="text" id="contact-subject" class="form-control" placeholder="e.g. Inquiry regarding March Sundarbans Tour" required>
+          <span class="error-message" id="c-subj-err">Please enter a subject.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-msg">Message *</label>
+          <textarea id="contact-msg" class="form-control" rows="4" placeholder="Write your message here..." required></textarea>
+          <span class="error-message" id="c-msg-err">Please write at least 10 characters.</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+      </form>
+    </div>
+
+    <!-- FAQ Accordion -->
+    <section class="section" style="padding-top: 0;">
+      <div class="section-header">
+        <span class="section-tag">Common Inquiries</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Click each query to expand or collapse details.</p>
+      </div>
+
+      <div class="accordion">
+        
+        <article class="accordion-item glass-panel">
+          <button class="accordion-header" aria-expanded="false">
+            <span>Is the Sundarbans tour safe for children and elderly travelers?</span>
+            <span class="accordion-icon">&#9662;</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Yes. Our ships are fitted with high guardrails, child-safety lifejackets, and steady boarding ramps. All forest trails are escorted by armed Bangladesh Forest Department escorts and trained naturalists.
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item glass-panel">
+          <button class="accordion-header" aria-expanded="false">
+            <span>How does the 10% group discount work?</span>
+            <span class="accordion-icon">&#9662;</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Whenever you enter 5 or more travelers on the booking form, our live cost estimator automatically deducts 10% from the package base cost before calculating your grand total.
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item glass-panel">
+          <button class="accordion-header" aria-expanded="false">
+            <span>What is your cancellation and refund policy?</span>
+            <span class="accordion-icon">&#9662;</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Cancellations requested at least 7 days prior to travel receive a full refund minus a 5% administrative bank fee. Trips canceled within 3 days receive a 50% refund or an open reschedule voucher valid for 6 months.
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item glass-panel">
+          <button class="accordion-header" aria-expanded="false">
+            <span>Are meals included during the tour?</span>
+            <span class="accordion-icon">&#9662;</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              All Sundarbans and Saint Martin packages are full-board (fresh breakfast, lunch, snacks, dinner, and a seafood BBQ). Vegetarian and special dietary requests are accommodated with prior notice.
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sundarban Trails Travel Agency. Built for Web Development Essentials Lab.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">&#8593;</button>
+  <script src="app.js"></script>
+</body>
+</html>
