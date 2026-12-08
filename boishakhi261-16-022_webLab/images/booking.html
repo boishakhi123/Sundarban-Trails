@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Tour | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><span class="logo-leaf">🌿</span> Sundarban Trails</a>
+      <button class="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="destination.html" class="nav-link">Destinations</a></li>
+          <li><a href="package.html" class="nav-link">Packages & Pricing</a></li>
+          <li><a href="booking.html" class="nav-link nav-cta active">Book Now</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="breadcrumb-separator">/</li>
+        <li aria-current="page">Booking & Cost Estimator</li>
+      </ol>
+    </nav>
+
+    <div class="section-header" style="margin-top: 1rem;">
+      <span class="section-tag">Reserve Online</span>
+      <h1 class="section-title">Book Your Expedition</h1>
+      <p class="section-subtitle">Fill in your travel preferences. The estimator panel on the right updates your live total and group discount in real time.</p>
+    </div>
+
+    <div class="form-grid">
+      
+      <!-- Booking Form -->
+      <form id="booking-form" class="glass-panel" style="padding: 2.2rem;" novalidate>
+        
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="book-name">Full Name *</label>
+          <input type="text" id="book-name" class="form-control" placeholder="Enter your full name" required>
+          <span class="error-message" id="name-error">Please enter your legal full name (at least 3 characters).</span>
+        </div>
+
+        <!-- Email & Phone -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-email">Email Address *</label>
+            <input type="email" id="book-email" class="form-control" placeholder="name@example.com" required>
+            <span class="error-message" id="email-error">Please provide a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="book-phone">Phone Number (BD) *</label>
+            <input type="tel" id="book-phone" class="form-control" placeholder="01XXXXXXXXX" required>
+            <span class="error-message" id="phone-error">Please enter a valid 11-digit BD number (01XXXXXXXXX).</span>
+          </div>
+        </div>
+
+        <!-- Date & Number of Travelers -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="travel-date">Travel Date *</label>
+            <input type="date" id="travel-date" class="form-control" required>
+            <span class="error-message" id="date-error">Travel date cannot be in the past.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="travelers-count">Number of Travelers *</label>
+            <input type="number" id="travelers-count" class="form-control" min="1" max="30" value="1" required>
+          </div>
+        </div>
+
+        <!-- Destination Select -->
+        <div class="form-group">
+          <label for="dest-select">Select Destination *</label>
+          <select id="dest-select" class="form-control" required>
+            <option value="sundarbans" data-price="14500" selected>Sundarbans Mangrove Safari (৳ 14,500 / person)</option>
+            <option value="coxsbazar" data-price="11200">Cox's Bazar Seaside Escape (৳ 11,200 / person)</option>
+            <option value="bandarban" data-price="13800">Bandarban Nilgiri Quest (৳ 13,800 / person)</option>
+            <option value="sreemangal" data-price="9500">Sreemangal Tea Valley (৳ 9,500 / person)</option>
+            <option value="saintmartin" data-price="17000">Saint Martin Coral Expedition (৳ 17,000 / person)</option>
+          </select>
+        </div>
+
+        <!-- Tour Tier (Radios) -->
+        <div class="form-group">
+          <label>Tour Tier / Experience Level *</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="tour_type" value="standard" checked> Standard
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="tour_type" value="deluxe"> Deluxe (+20% upgraded cabins)
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="tour_type" value="premium"> Premium (+40% VIP suite & transport)
+            </label>
+          </div>
+        </div>
+
+        <!-- Add-ons (Checkboxes) -->
+        <div class="form-group">
+          <label>Optional Add-Ons (Per Person)</label>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" class="addon-checkbox" data-addon-price="1500" value="hotel_upgrade"> 4-Star Room Upgrade (+৳ 1,500)
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="addon-checkbox" data-addon-price="1200" value="guide"> Private Naturalist Guide (+৳ 1,200)
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="addon-checkbox" data-addon-price="800" value="drone"> Drone Video & Photo Album (+৳ 800)
+            </label>
+          </div>
+        </div>
+
+        <!-- Special Notes -->
+        <div class="form-group">
+          <label for="book-notes">Special Requests / Dietary Restrictions</label>
+          <textarea id="book-notes" class="form-control" rows="3" placeholder="Tell us if you require vegetarian meals, child car seats, or airport pickup..."></textarea>
+        </div>
+
+        <!-- Buttons -->
+        <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">Submit Booking Inquiry</button>
+          <button type="reset" class="btn btn-outline" style="padding: 0.75rem 1.4rem;">Reset</button>
+        </div>
+      </form>
+
+      <!-- Live Cost Estimator -->
+      <aside class="estimator-panel glass-panel" aria-label="Cost Summary">
+        <h3>Live Cost Estimate</h3>
+        
+        <div class="estimate-line">
+          <span>Base Price / Person:</span>
+          <span id="est-base" style="font-weight: 700;">৳ 14,500</span>
+        </div>
+
+        <div class="estimate-line">
+          <span>Number of Travelers:</span>
+          <span id="est-travelers" style="font-weight: 700;">1</span>
+        </div>
+
+        <div class="estimate-line">
+          <span>Add-ons Subtotal:</span>
+          <span id="est-addons" style="font-weight: 700;">৳ 0</span>
+        </div>
+
+        <!-- 10% Group Discount line toggles for 5+ travelers -->
+        <div class="estimate-line discount" id="est-discount-row" style="display: none;">
+          <span>Group Discount (10% Off):</span>
+          <span id="est-discount">- ৳ 0</span>
+        </div>
+
+        <div class="estimate-line total">
+          <span>Estimated Total:</span>
+          <span id="est-total">৳ 14,500</span>
+        </div>
+
+        <div style="margin-top: 1.5rem; padding: 0.9rem; background: rgba(17,76,62,0.08); border-radius: var(--radius-sm); font-size: 0.85rem; color: var(--text-muted);">
+          ℹ️ <strong>Transparent Pricing:</strong> Final cost includes VAT, Government Forest Board permits, and service charges. No upfront credit card required.
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sundarban Trails Travel Agency. Built for Web Development Essentials Lab.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">&#8593;</button>
+  <script src="app.js"></script>
+</body>
+</html>

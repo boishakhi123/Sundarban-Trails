@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations Across Bangladesh | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><span class="logo-leaf">🌿</span> Sundarban Trails</a>
+      <button class="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="destination.html" class="nav-link active">Destinations</a></li>
+          <li><a href="package.html" class="nav-link">Packages & Pricing</a></li>
+          <li><a href="booking.html" class="nav-link nav-cta">Book Now</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="breadcrumb-separator">/</li>
+        <li aria-current="page">Destinations</li>
+      </ol>
+    </nav>
+
+    <div class="section-header" style="margin-top: 1rem;">
+      <span class="section-tag">Explore Bangladesh</span>
+      <h1 class="section-title">All Tour Destinations</h1>
+      <p class="section-subtitle">Filter tours dynamically by geographic zone, tour style, or maximum budget.</p>
+    </div>
+
+    <!-- Dynamic Filter Controls -->
+    <div class="glass-panel filter-wrapper" role="search" aria-label="Tour Filters">
+      <div class="filter-group">
+        <label for="region-filter">Region:</label>
+        <select id="region-filter" class="filter-select">
+          <option value="all">All Regions</option>
+          <option value="khulna">Khulna & South</option>
+          <option value="chittagong">Chittagong & Hills</option>
+          <option value="sylhet">Sylhet & North-East</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="type-filter">Tour Type:</label>
+        <select id="type-filter" class="filter-select">
+          <option value="all">All Types</option>
+          <option value="wildlife">Eco Wildlife</option>
+          <option value="beach">Beach & Coastal</option>
+          <option value="trekking">Hill Trekking</option>
+          <option value="nature">Tea & Nature</option>
+        </select>
+      </div>
+
+      <div class="range-slider-group">
+        <label for="price-range">Max Budget:</label>
+        <input type="range" id="price-range" min="8000" max="25000" step="1000" value="25000">
+        <span class="range-val" id="price-val">৳ 25,000</span>
+      </div>
+    </div>
+
+    <div id="filter-empty-msg" class="glass-panel" style="display: none; padding: 2.5rem; text-align: center; margin-bottom: 2rem;">
+      <p style="font-size: 1.15rem; color: var(--text-muted);">No tour packages match your selected filter. Try raising the price range or resetting filters.</p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-3" id="destinations-grid">
+      
+      <!-- Sundarban -->
+      <article class="card glass-panel destination-card" data-region="khulna" data-type="wildlife" data-price="14500">
+        <div class="card-media">
+          <span class="card-badge">Khulna • Wildlife</span>
+          <img src="images/sundarban.jpg" alt="Sundarbans Mangrove Canal" data-fallback="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Sundarbans Mangrove Safari</h2>
+          <p class="card-desc">3 Days cruise covering Kotka sanctuary, Harbaria tiger trail, and quiet canal boat exploration.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 14,500 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Cox's Bazar -->
+      <article class="card glass-panel destination-card" data-region="chittagong" data-type="beach" data-price="11200">
+        <div class="card-media">
+          <span class="card-badge">Chittagong • Beach</span>
+          <img src="images/coxsbazar.jpg" alt="Cox's Bazar Sea Beach" data-fallback="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Cox's Bazar Seaside Escape</h2>
+          <p class="card-desc">3 Days oceanfront stay, sunset Marine Drive cruise, Himchari hills, and fresh seafood dinner.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 11,200 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bandarban -->
+      <article class="card glass-panel destination-card" data-region="chittagong" data-type="trekking" data-price="13800">
+        <div class="card-media">
+          <span class="card-badge">Chittagong • Trekking</span>
+          <img src="images/bandarban.jpg" alt="Bandarban Hills and Clouds" data-fallback="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Bandarban Nilgiri & Chimbuk</h2>
+          <p class="card-desc">3 Days off-road 4WD mountain adventure, high peak cloud viewpoints, and tribal village stays.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 13,800 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sreemangal -->
+      <article class="card glass-panel destination-card" data-region="sylhet" data-type="nature" data-price="9500">
+        <div class="card-media">
+          <span class="card-badge">Sylhet • Tea & Nature</span>
+          <img src="images/sylhet.jpg" alt="Sreemangal Tea Garden" data-fallback="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Sreemangal Tea Valley Trail</h2>
+          <p class="card-desc">2 Days eco-cottage retreat, Lawachara rain forest exploration, and authentic 7-layer tea tasting.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 9,500 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Saint Martin -->
+      <article class="card glass-panel destination-card" data-region="chittagong" data-type="beach" data-price="17000">
+        <div class="card-media">
+          <span class="card-badge">Chittagong • Coral Island</span>
+          <img src="images/saintmartin.jpg" alt="Saint Martin Coral Island Beach" data-fallback="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Saint Martin Coral Expedition</h2>
+          <p class="card-desc">3 Days cruise ship voyage, Chera Dwip cycling, coral reef snorkeling, and beachfront stargazing.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 17,000 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Rangamati -->
+      <article class="card glass-panel destination-card" data-region="chittagong" data-type="nature" data-price="10500">
+        <div class="card-media">
+          <span class="card-badge">Chittagong • Lake & Hills</span>
+          <img src="images/rangamati.jpg" alt="Kaptai Lake Boat Tour" data-fallback="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Rangamati Kaptai Lake Voyage</h2>
+          <p class="card-desc">2 Days motorized wooden boat cruise across Kaptai Lake, Shuvolong falls hike, and Chakma handicraft markets.</p>
+          <div class="card-meta">
+            <div class="card-price">৳ 10,500 <span>/ person</span></div>
+            <a href="destination-details.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">View Itinerary</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sundarban Trails Travel Agency. Built for Web Development Essentials Lab.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">&#8593;</button>
+  <script src="app.js"></script>
+</body>
+</html>
